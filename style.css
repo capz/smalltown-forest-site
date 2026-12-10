@@ -1,0 +1,135 @@
+:root {
+  color-scheme: dark;
+  --page: #24213f;
+  --frame: #393458;
+  --panel: #211f35;
+  --masthead: #534d7e;
+  --border: #baa4db;
+  --cream: #feedd0;
+  --muted: #e4d9ee;
+  --gold: #ffdc91;
+  --green: #b5d394;
+}
+
+*, *::before, *::after { box-sizing: border-box; }
+html { scroll-behavior: smooth; }
+body {
+  margin: 0;
+  background: var(--page);
+  color: var(--cream);
+  font: 1rem/1.5 system-ui, sans-serif;
+}
+a { color: inherit; }
+a:focus-visible { outline: 3px solid var(--gold); outline-offset: 4px; }
+.skip-link {
+  position: absolute;
+  z-index: 1;
+  inset: .5rem auto auto .5rem;
+  padding: .5rem .75rem;
+  transform: translateY(-200%);
+  background: var(--panel);
+}
+.skip-link:focus { transform: none; }
+
+.shell {
+  width: min(100% - 2rem, 76rem);
+  margin: clamp(1rem, 3vw, 2rem) auto;
+  padding: clamp(.55rem, 1.4vw, 1rem);
+  border: clamp(.3rem, .8vw, .65rem) solid var(--frame);
+  background: var(--panel);
+}
+.masthead {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: .55rem 1.5rem;
+  padding: .9rem clamp(.8rem, 2.8vw, 1.7rem);
+  background: var(--masthead);
+  font-family: Consolas, "Courier New", monospace;
+}
+.wordmark {
+  color: var(--gold);
+  font-size: clamp(1.15rem, 3vw, 1.9rem);
+  font-weight: 700;
+  letter-spacing: .025em;
+  text-decoration: none;
+  text-transform: uppercase;
+}
+nav { display: flex; flex-wrap: wrap; gap: .4rem 1.35rem; }
+nav a {
+  font-size: .9rem;
+  text-decoration-thickness: .075em;
+  text-underline-offset: .22em;
+}
+nav a:hover { color: var(--gold); }
+
+.hero {
+  display: grid;
+  align-items: end;
+  min-height: clamp(24rem, 44vw, 32rem);
+  margin-block: clamp(.8rem, 2vw, 1.5rem);
+  padding: clamp(.75rem, 2vw, 1.3rem);
+  border: .3rem solid var(--border);
+  background: #45554e url("art/woodland-village.jpg") center 48% / cover no-repeat;
+}
+.intro {
+  width: min(100%, 28rem);
+  padding: clamp(1rem, 2.7vw, 1.55rem);
+  background: #29243e;
+  border-left: .2rem solid var(--gold);
+}
+h1 {
+  margin: 0;
+  font: 700 clamp(1.7rem, 4vw, 2.65rem)/1.07 Georgia, serif;
+}
+h1 span { display: block; font-size: .85em; font-weight: 400; }
+.intro p { margin: 1rem 0; color: var(--muted); }
+.button {
+  display: inline-block;
+  padding: .65rem 1rem;
+  background: var(--green);
+  color: var(--panel);
+  font-weight: 750;
+  text-decoration: none;
+}
+.button:hover { background: var(--gold); }
+
+.gallery h2 {
+  margin: 0 0 .75rem;
+  font: 700 clamp(1.25rem, 3vw, 1.7rem)/1.2 Consolas, "Courier New", monospace;
+}
+.gallery-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: clamp(.65rem, 2vw, 1.25rem);
+}
+figure { margin: 0; }
+figure a { display: block; border: 2px solid var(--frame); }
+figure a:hover { border-color: var(--gold); }
+figure img {
+  display: block;
+  width: 100%;
+  height: auto;
+  aspect-ratio: 16 / 9;
+  object-fit: cover;
+  background: #45554e;
+}
+figcaption { margin-top: .45rem; color: var(--muted); font-size: .94rem; }
+.gallery-note { margin: 1.15rem 0; color: var(--muted); }
+footer {
+  margin-top: 1.5rem;
+  padding: .8rem 0 .15rem;
+  border-top: 1px solid var(--frame);
+  color: var(--muted);
+  font-size: .875rem;
+}
+
+@media (max-width: 39rem) {
+  .shell { width: calc(100% - 1rem); margin-block: .5rem; }
+  .hero { min-height: 27rem; background-position: center top; }
+  .gallery-grid { grid-template-columns: 1fr; }
+}
+@media (prefers-reduced-motion: reduce) {
+  html { scroll-behavior: auto; }
+}
