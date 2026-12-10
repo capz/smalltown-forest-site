@@ -16,7 +16,8 @@
       <a class="wordmark" href="./">Smalltown Forest</a>
       <nav aria-label="Main navigation">
         <a href="#about">Game overview</a>
-        <a href="#artwork">Village artwork</a>
+        <a href="#villagers">Villagers</a>
+        <a href="#screenshots">Screenshots</a>
       </nav>
     </header>
     <main id="main">
@@ -24,23 +25,93 @@
         <div class="intro">
           <h1 id="title"><span>Welcome to</span> Smalltown Forest</h1>
           <p>A village life sim in development for GameCube. Get to know your neighbours and make a little woodland town your own.</p>
-          <a class="button" href="#artwork">See village artwork</a>
+          <a class="button" href="#screenshots">See screenshots</a>
         </div>
       </section>
-      <section id="artwork" class="gallery" aria-labelledby="artwork-title">
-        <h2 id="artwork-title">Village artwork</h2>
-        <div class="gallery-grid">
-          <figure>
-            <a href="art/summer-village.jpg" aria-label="Open Summer in Smalltown artwork">
-              <img src="art/summer-village.jpg" alt="Concept art showing the village with summer triangle grass" width="1671" height="941" loading="lazy" decoding="async">
-            </a>
-            <figcaption>Summer in Smalltown</figcaption>
+      <p class="development-notice"><strong>In development.</strong> Artwork and features may change. The in-game environments use placeholder assets.</p>
+      <section id="villagers" class="noticeboard" aria-labelledby="villagers-title">
+        <h2 id="villagers-title">Meet the villagers</h2>
+        <div class="posters">
+          <figure class="poster">
+            <img src="art/villagers/fox.png" alt="" width="256" height="256" loading="lazy" decoding="async">
+            <figcaption>Fox</figcaption>
+          </figure>
+          <figure class="poster">
+            <img src="art/villagers/cat.png" alt="" width="256" height="256" loading="lazy" decoding="async">
+            <figcaption>Cat</figcaption>
+          </figure>
+          <figure class="poster">
+            <img src="art/villagers/bunny.png" alt="" width="256" height="256" loading="lazy" decoding="async">
+            <figcaption>Bunny</figcaption>
+          </figure>
+          <figure class="poster">
+            <img src="art/villagers/giraffe.png" alt="" width="256" height="256" loading="lazy" decoding="async">
+            <figcaption>Giraffe</figcaption>
           </figure>
         </div>
-        <p class="gallery-note">Gameplay screenshots will be added here as development continues.</p>
+      </section>
+      <section id="screenshots" class="gallery" aria-labelledby="screenshots-title">
+        <h2 id="screenshots-title">Screenshots</h2>
+        <div class="gallery-viewer">
+          <img id="featured-capture" src="art/screenshots/snowy-village.webp" alt="Snow blankets the village as the streetlights come on." width="777" height="479" decoding="async">
+          <div class="gallery-details">
+            <div class="capture-description" aria-live="polite">
+              <h3 id="capture-title">Winter in town</h3>
+              <p id="capture-caption">Snow blankets the village as the streetlights come on.</p>
+            </div>
+            <a class="button" id="capture-full-size" href="art/screenshots/snowy-village.webp">View full size</a>
+            <div class="gallery-controls" hidden>
+              <button type="button" id="capture-previous">Previous</button>
+              <button type="button" id="capture-next">Next</button>
+            </div>
+          </div>
+        </div>
+        <ul class="gallery-thumbnails" aria-label="All gameplay screenshots">
+          <li>
+            <a href="art/screenshots/hearth-store.webp" data-title="Hearth's Store" data-caption="Inside Hearth's Store, with a counter and a central display table.">
+              <img src="art/screenshots/hearth-store-thumb.webp" alt="Hearth's Store" width="240" height="148" loading="lazy" decoding="async">
+            </a>
+          </li>
+          <li>
+            <a href="art/screenshots/koban.webp" data-title="Koban lost and found" data-caption="The Koban interior with a prompt to browse lost property.">
+              <img src="art/screenshots/koban-thumb.webp" alt="Koban lost and found" width="240" height="148" loading="lazy" decoding="async">
+            </a>
+          </li>
+          <li>
+            <a href="art/screenshots/notice-board.webp" data-title="Village notice board" data-caption="An in-game notice points players to the helicopter pad for visiting the next town.">
+              <img src="art/screenshots/notice-board-thumb.webp" alt="Village notice board" width="240" height="148" loading="lazy" decoding="async">
+            </a>
+          </li>
+          <li>
+            <a href="art/screenshots/snowy-village.webp" data-title="Winter in town" data-caption="Snow blankets the village as the streetlights come on." aria-current="true">
+              <img src="art/screenshots/snowy-village-thumb.webp" alt="Winter in town" width="240" height="148" loading="lazy" decoding="async">
+            </a>
+          </li>
+          <li>
+            <a href="art/screenshots/winter-shore-debug.webp" data-title="Winter shoreline development capture" data-caption="A snowy shoreline with the in-game performance overlay visible.">
+              <img src="art/screenshots/winter-shore-debug-thumb.webp" alt="Winter shoreline development capture" width="240" height="148" loading="lazy" decoding="async">
+            </a>
+          </li>
+          <li>
+            <a href="art/screenshots/shoreline.webp" data-title="By the water" data-caption="A villager stands by the water on a triangle-patterned shoreline.">
+              <img src="art/screenshots/shoreline-thumb.webp" alt="By the water" width="240" height="148" loading="lazy" decoding="async">
+            </a>
+          </li>
+          <li>
+            <a href="art/screenshots/snowy-shore.webp" data-title="Snowy shoreline" data-caption="Two villagers stand on a snowy bank beside blue water.">
+              <img src="art/screenshots/snowy-shore-thumb.webp" alt="Snowy shoreline" width="240" height="148" loading="lazy" decoding="async">
+            </a>
+          </li>
+          <li>
+            <a href="art/screenshots/daylight-location.webp" data-title="Daylight settings" data-caption="The daylight settings show local sunrise and sunset times for Helsinki.">
+              <img src="art/screenshots/daylight-location-thumb.webp" alt="Daylight settings" width="240" height="148" loading="lazy" decoding="async">
+            </a>
+          </li>
+        </ul>
       </section>
     </main>
     <footer>Smalltown Forest <span aria-hidden="true">&middot;</span> In development for GameCube</footer>
   </div>
+  <script src="gallery.js"></script>
 </body>
 </html>
