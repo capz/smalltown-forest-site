@@ -71,7 +71,7 @@ nav a:hover { color: var(--gold); }
   margin-block: clamp(.8rem, 2vw, 1.5rem);
   padding: clamp(.75rem, 2vw, 1.3rem);
   border: .3rem solid var(--border);
-  background: #45554e url("art/woodland-village.jpg") center 48% / cover no-repeat;
+  background: #45554e url("art/summer-village.jpg") center 48% / cover no-repeat;
 }
 .intro {
   width: min(100%, 28rem);

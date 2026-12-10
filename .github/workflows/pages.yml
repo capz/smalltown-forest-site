@@ -20,7 +20,7 @@ jobs:
         if: github.event_name != 'pull_request'
         run: |
           mkdir -p dist
-          cp index.html style.css CNAME .nojekyll dist/
+          cp index.html style.css dist/
           cp -r art dist/
       - uses: actions/upload-pages-artifact@v3
         if: github.event_name != 'pull_request'
